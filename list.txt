@@ -1,0 +1,63 @@
+sightline-addon-list-signature 1 9ed8032c9c646ffbd0180a8138ce4fc9c6020d6eeaa0027d0cbc4e5572f4a3780766c41d9434041760ee7d5473ce9510730aedd94a16ee696ad5abcd91a4e102
+{
+  "format": "sightline-addon-list",
+  "list": 1,
+  "serial": 1,
+  "addons": [
+    {
+      "id": "blender",
+      "name": "Render in Blender",
+      "publisher": "Brambler",
+      "about": "Renders your camera paths and follow shots in Blender, with other light, weather, lenses and materials.",
+      "versions": [
+        {
+          "version": "0.3.5",
+          "package": "https://github.com/Brambler/sightline-blender/releases/download/v0.3.5/blender.sightline-addon.zip",
+          "size": 14372484,
+          "sha256": "c03748237a91f6e23fc60a9972028b187a964c5b5b46d8f3bb0fd8d34657ca54",
+          "uses": {
+            "setup": 1,
+            "renderer": 1
+          },
+          "asks": [],
+          "needs": [
+            {
+              "id": "blender",
+              "name": "Blender",
+              "min": "5.3",
+              "below": "5.4"
+            }
+          ],
+          "sightline": "0.2.0",
+          "notes": "The first public version. It renders your camera paths and follow shots in Blender, with the light, weather, lens and materials you choose.\n\n**What it does**\n- Mix one of twelve moods (golden hour, night, thunderstorm, snowy evening and more) with one of five camera styles and four materials. Every setting behind them can be changed, and a look you like can be saved for other shots.\n- A preview shows the look within minutes and says how long the whole shot will take.\n- Everything is kept: each version has its own scene, settings and pictures. You can change a scene in Blender yourself, or let an AI assistant do it; the guide in the render folder explains how.\n- A cancelled render goes on where it stopped.\n\n**What you need**\n- Blender 5.3 (free, from blender.org or the Microsoft Store), CS2 and Source2Viewer-CLI.\n- 32 GB of memory is comfortable. A map's first render needs about 13 GB of free disk space.\n- An NVIDIA card is what we tested with. AMD and Intel cards should work but are untested. Without a card Blender can use, the processor draws, which takes many times longer.\n\n**Good to know**\n- It takes time: about 30 seconds for each finished 1920x1080 picture on a fast card, so a few seconds of video take hours.\n- The first render of a map prepares it first. That can take half an hour, once.\n- Players walk, run and crouch by an estimate. They don't shoot, jump or fall, because a demo doesn't hold that.\n- A player's own view can't be rendered yet.\n\n**Known faults**\n- Nuke: a white glass door has the wrong colour, and a floor grating shines too little.\n- Mirage: two spots come out wrong when NVIDIA's OptiX draws. Finished pictures use CUDA unless you choose OptiX, so this mostly shows in previews.\n\nIt downloads nothing and has no network code. The render folder holds the map's textures, which belong to Valve: share the pictures and the video, not the folder."
+        }
+      ]
+    },
+    {
+      "id": "sightline-assistant",
+      "name": "Sightline Assistant",
+      "publisher": "Brambler",
+      "about": "Lets Claude or ChatGPT on this PC look at the open demo with you and, if you allow it, build cameras.",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "package": "https://github.com/Brambler/sightline-mcp/releases/download/v0.3.0/sightline-assistant-0.3.0.sightline-addon.zip",
+          "size": 2105385,
+          "sha256": "736076847fa602c300125138b9badf9a3f67c8bcc16e6288c232866958391e74",
+          "uses": {
+            "setup": 1,
+            "live": 2
+          },
+          "asks": [
+            "move",
+            "edit",
+            "names"
+          ],
+          "sightline": "0.2.0",
+          "notes": "The first version."
+        }
+      ]
+    }
+  ],
+  "stopped": []
+}
